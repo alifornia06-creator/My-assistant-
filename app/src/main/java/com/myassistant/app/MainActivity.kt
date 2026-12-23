@@ -29,7 +29,7 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
     private lateinit var tts: TextToSpeech
     private var recognizer: SpeechRecognizer? = null
     private val history = JSONArray()
-    private val model = "llama-3.3-70b-versatile"
+    private val model  = "openai/gpt-oss-120b"
 
     private fun dp(v: Int) = (v * resources.displayMetrics.density).toInt()
     private fun prefs() = getSharedPreferences("assistant", Context.MODE_PRIVATE)
